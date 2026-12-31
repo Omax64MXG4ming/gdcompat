@@ -20,7 +20,7 @@ Run **Geometry Dash 2.2091** on **iOS 10 and iOS 12** (arm64) by patching GD's I
 3. Paste a direct `https` link to the IPA. A share page will not work.
 4. Download the `GeometryDash-iOS10` artifact (a zip holding the IPA) and install it.
    The build expires, so make sure to download it!
-
+c
 ## Use it on your computer
 
 You need `python3`, `ldid`, `zip`, `unzip` and the two libraries, either built
